@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính Tiền Điện</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-amber-100 min-h-screen p-6 flex items-center justify-center cursor-pointer">
+
+    <div class="max-w-xl w-full bg-green-600 p-8 rounded-2xl shadow-2xl border border-gray-200">
+        <h1 class="text-3xl font-bold text-center text-amber-100 mb-6">Tính Tiền Điện</h1>
+
+        <!-- Tên -->
+        <div class="mb-4">
+            <label class=" text-amber-100 font-semibold block">Tên khách hàng:</label>
+            <input id="tenKH" type="text" placeholder="Nhập tên khách hàng"
+                class="w-full p-3 mt-1 border border-white text-amber-100 rounded-lg outline-none focus:ring focus:ring-blue-300 placeholder-amber-100">
+        </div> 
+
+        <!-- Số kw -->
+        <div class="mb-4">
+            <label class=" text-amber-100 font-semibold block">Số kW tiêu thụ:</label>
+            <input id="soKW" type="number" placeholder="Nhập số kW"
+                class="w-full p-3 mt-1 border border-white text-amber-100 rounded-lg outline-none focus:ring focus:ring-blue-300 placeholder-amber-100">
+        </div>
+
+        <!-- Button -->
+        <button onclick="tinhTienDien()"
+            class="w-full mt-4 bg-amber-100 text-black py-3 rounded-xl text-lg font-semibold hover:bg-amber-200">
+            Tính tiền điện
+        </button>
+
+        <!-- Kết quả -->
+        <div id="ketQua"
+            class="mt-6 text-center text-xl font-bold p-4 rounded-xl hidden">
+        </div>
+    </div>
+
+
+    <script src="./bai2.js"> </script>
+
+</body>
+</html>

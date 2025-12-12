@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính Tiền Cáp</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./src/output.css">
+   
+    
+</head>
+
+<body class="bg-gradient-to-br from-blue-50 to-purple-100 min-h-screen p-6">
+
+    <div class="max-w-3xl mx-auto bg-white shadow-2xl p-8 rounded-2xl border border-purple-300">
+        <h1 class="text-3xl font-extrabold text-center text-purple-700 mb-6">
+            Bảng Tính Tiền Cáp
+        </h1>
+
+        <!-- Form nhập -->
+        <div class="space-y-4">
+
+            <div>
+                <label class="font-semibold text-purple-700">Mã khách hàng</label>
+                <input id="maKH" type="text" class="w-full mt-1 p-2 border rounded-md">
+            </div>
+
+            <div>
+                <label class="font-semibold text-purple-700">Loại khách hàng</label>
+                <select id="loaiKH" onchange="toggleKetNoi()" 
+                        class="w-full mt-1 p-2 border rounded-md bg-purple-50">
+                    <option value="">-- Chọn loại khách hàng --</option>
+                    <option value="ND">Nhà dân</option>
+                    <option value="DN">Doanh nghiệp</option>
+                </select>
+            </div>
+
+            <!-- Số kết nối chỉ hiện khi chọn DN -->
+            <div id="groupKetNoi" class="hidden">
+                <label class="font-semibold text-purple-700">Số kết nối</label>
+                <input id="soKetNoi" type="number" class="w-full mt-1 p-2 border rounded-md">
+            </div>
+
+            <div>
+                <label class="font-semibold text-purple-700">Số kênh cao cấp</label>
+                <input id="soKenh" type="number" class="w-full mt-1 p-2 border rounded-md">
+            </div>
+
+            <button onclick="tinhTienCap()"
+                class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-xl font-bold mt-2 shadow-lg">
+                Tính Tiền
+            </button>
+        </div>
+
+        <!-- Kết quả -->
+        <div id="ketQua" class="mt-6 text-lg font-bold text-green-700"></div>
+
+        <!-- Bảng thông tin -->
+        <h2 class="text-xl font-bold mt-10 text-purple-700">Bảng Giá</h2>
+
+        <div class="mt-3 bg-purple-50 p-4 rounded-lg border border-purple-200">
+            <p class="font-bold">Nhà dân:</p>
+            <ul class="list-disc ml-6">
+                <li>Phí xử lý hóa đơn: <b>4.5$</b></li>
+                <li>Phí dịch vụ cơ bản: <b>20.5$</b></li>
+                <li>Thuê kênh cao cấp: <b>7.5$ / kênh</b></li>
+            </ul>
+
+            <p class="font-bold mt-4">Doanh nghiệp:</p>
+            <ul class="list-disc ml-6">
+                <li>Phí xử lý hóa đơn: <b>15$</b></li>
+                <li>Phí dịch vụ cơ bản: <b>75$ cho 10 kết nối đầu</b></li>
+                <li>Mỗi kết nối thêm: <b>5$ / kết nối</b></li>
+                <li>Thuê kênh cao cấp: <b>50$ / kênh</b></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script src="./bai4.js"></script>
+
+</body>
+</html>

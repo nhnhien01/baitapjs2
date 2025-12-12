@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Tuyển Sinh</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-black min-h-screen flex items-center justify-center p-6">
+
+    <div class="bg-amber-50 w-full max-w-xl p-8 rounded-2xl shadow-2xl border border-gray-200">
+        
+        <h1 class="text-3xl font-bold text-center mb-6 text-red-600">
+            Quản Lý Tuyển Sinh
+        </h1>
+        <div class="grid grid-cols-1 gap-4">
+            <div>
+                <label class="font-semibold">Điểm chuẩn hội đồng</label>
+                <input id="diemChuan" type="number" placeholder="Nhập điểm chuẩn"
+                       class="mt-1 w-full p-3 border rounded-lg outline-none focus:ring focus:ring-blue-300">
+            </div>
+            <div>
+                <label class="font-semibold">Điểm môn 1</label>
+                <input id="mon1" type="number"
+                       class="mt-1 w-full p-3 border rounded-lg outline-none focus:ring focus:ring-blue-300">
+            </div>
+
+            <div>
+                <label class="font-semibold">Điểm môn 2</label>
+                <input id="mon2" type="number"
+                       class="mt-1 w-full p-3 border rounded-lg outline-none focus:ring focus:ring-blue-300">
+            </div>
+
+            <div>
+                <label class="font-semibold">Điểm môn 3</label>
+                <input id="mon3" type="number"
+                       class="mt-1 w-full p-3 border rounded-lg outline-none focus:ring focus:ring-blue-300">
+            </div>
+
+            <div>
+                <label class="font-semibold">Khu vực</label>
+                <select id="khuVuc"
+                        class="mt-1 w-full p-3 border rounded-lg outline-none focus:ring focus:ring-blue-300">
+                    <option value="X">Không ưu tiên</option>
+                    <option value="A">A (+2)</option>
+                    <option value="B">B (+1)</option>
+                    <option value="C">C (+0.5)</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="font-semibold">Đối tượng dự thi</label>
+                <select id="doiTuong"
+                        class="mt-1 w-full p-3 border rounded-lg outline-none focus:ring focus:ring-blue-300">
+                    <option value="0">Không ưu tiên</option>
+                    <option value="1">1 (+2.5)</option>
+                    <option value="2">2 (+1.5)</option>
+                    <option value="3">3 (+1)</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Button -->
+        <button onclick="tinhKetQua()"
+            class="w-full mt-6 bg-green-600 text-white py-3 rounded-xl text-lg font-semibold hover:opacity-90 shadow-lg">
+            Tính kết quả
+        </button>
+
+        <!-- Kết quả -->
+        <div id="ketQua"
+             class="mt-6 text-center text-xl font-bold p-4 rounded-xl hidden">
+        </div>
+
+    </div>
+
+    <script src="./bai1.js">
+       
+    </script>
+
+</body>
+</html>
